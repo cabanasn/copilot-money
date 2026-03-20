@@ -6,7 +6,7 @@ Copilot is a mobile personal finance app built for iOS and Android. It gives you
 
 ## Demo
 
-<video src="screenshots/demo.mp4" width="600" controls></video>
+<video src="https://github.com/user-attachments/assets/f1b6024d-de32-45dd-a7ee-161caa4ce5d0" width="600" controls></video>
 
 ---
 
